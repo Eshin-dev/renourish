@@ -10,12 +10,15 @@ const navLinks = [
 ];
 
 export function SiteHeader() {
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+    const logoSrc = `${basePath}/renourish_logo_tpBgrnd.png`;
+
     return (
         <header className="sticky top-0 z-30 border-b border-sand/60 bg-cream/95 backdrop-blur">
             <Container className="flex flex-wrap items-center gap-4 py-4">
                 <Link href="#hero" className="flex items-center gap-3 text-bark">
                     <Image
-                        src="/renourish_logo_tpBgrnd.png"
+                        src={logoSrc}
                         alt="Renourish logo"
                         width={84}
                         height={94}

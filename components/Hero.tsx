@@ -9,6 +9,9 @@ const highlights = [
 ];
 
 export function Hero() {
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+    const logoFull = `${basePath}/renourish_logo_tpBgrnd.png`;
+
     return (
         <section id="hero" className="bg-cloud/70 pb-20 pt-24">
             <Container className="flex flex-col items-center gap-10 text-center">
@@ -16,7 +19,7 @@ export function Hero() {
                     <div className="relative flex h-60 w-60 items-center justify-center rounded-full bg-gradient-to-br from-cream to-sand/80 shadow-[0_40px_80px_rgba(63,44,31,0.12)] sm:h-72 sm:w-72">
                         <span className="absolute inset-2 rounded-full border border-sand/60" />
                         <Image
-                            src="/renourish_logo_tpBgrnd.png"
+                            src={logoFull}
                             alt="Renourish logo"
                             width={260}
                             height={290}
