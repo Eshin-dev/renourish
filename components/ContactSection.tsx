@@ -13,8 +13,8 @@ export function ContactSection() {
                             Book a consultation or request a clarity call
                         </h2>
                         <p className="mt-4 text-bark/80">
-                            Sessions are available virtually worldwide and in-person in the
-                            Pacific Northwest. We respond to every inquiry within 1-2 business
+                            Sessions are available virtually across the UK and in-person in
+                            Longridge, Preston. We respond to every enquiry within 1–2 working
                             days.
                         </p>
                     </div>
@@ -27,18 +27,18 @@ export function ContactSection() {
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Consultation hours</p>
-                            <p>Tuesday – Friday, 9am – 5pm PT</p>
+                            <p>Tuesday – Friday, 9am – 5pm UK time</p>
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Location</p>
-                            <p>Seattle studio & secure telehealth.</p>
+                            <p>Longridge studio & secure telehealth.</p>
                         </div>
                         <div className="flex flex-wrap items-center gap-3">
-                            <a className="btn-primary" href="mailto:hello@renourish.co">
-                                Book consultation
+                            <a className="btn-primary w-full justify-center sm:w-auto" href="mailto:hello@renourish.co">
+                                Book Consultation
                             </a>
                             <a className="btn-link" href="mailto:hello@renourish.co?subject=Clarity%20Call">
-                                Request clarity call
+                                Request Clarity Call
                             </a>
                         </div>
                     </div>

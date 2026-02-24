@@ -55,7 +55,7 @@ export function Services() {
                 </div>
                 <div className="mt-10 rounded-3xl border border-sage/30 bg-moss/10 p-6 text-center">
                     <p className="text-lg font-semibold text-bark">
-                        Packages start at $240 for the full journey, with single sessions available.
+                        Packages start at £240 for the full journey, with single sessions available.
                     </p>
                     <p className="mt-2 text-bark/75">
                         Email <a className="btn-link" href="mailto:hello@renourish.co">hello@renourish.co</a> to request the current schedule.

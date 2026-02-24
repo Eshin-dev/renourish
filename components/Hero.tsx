@@ -40,10 +40,10 @@ export function Hero() {
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-4">
                     <a className="btn-primary" href="mailto:hello@renourish.co">
-                        Book a consultation
+                        Book a Consultation
                     </a>
                     <Link href="#services" className="btn-link">
-                        Explore the process
+                        Explore the Process
                     </Link>
                 </div>
                 <ul className="grid w-full gap-4 text-left text-bark/85 md:grid-cols-3">
