@@ -38,7 +38,7 @@ export function Hero() {
                         rituals that feel gentle yet deeply restorative.
                     </p>
                 </div>
-                <div className="flex flex-wrap justify-center gap-4">
+                <div className="flex flex-wrap items-center justify-center gap-4">
                     <a className="btn-primary" href="mailto:hello@renourish.co">
                         Book a consultation
                     </a>

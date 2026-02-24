@@ -27,8 +27,8 @@ export function SiteHeader() {
                     />
                     <span className="text-lg font-semibold tracking-wide">Renourish</span>
                 </Link>
-                <nav className="ml-auto">
-                    <ul className="flex flex-wrap items-center gap-4 text-sm font-medium text-bark/80">
+                <nav className="ml-auto w-full sm:w-auto">
+                    <ul className="flex flex-wrap items-center justify-center gap-4 text-sm font-medium text-bark/80">
                         {navLinks.map((link) => (
                             <li key={link.href}>
                                 <Link
@@ -41,7 +41,7 @@ export function SiteHeader() {
                         ))}
                     </ul>
                 </nav>
-                <a className="btn-primary text-sm" href="mailto:hello@renourish.co">
+                <a className="btn-primary text-sm w-full justify-center sm:ml-4 sm:w-auto" href="mailto:hello@renourish.co">
                     Book consultation
                 </a>
             </Container>
