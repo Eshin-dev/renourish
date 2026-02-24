@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Testimonials } from "@/components/Testimonials";
 import { SocialLinks } from "@/components/SocialLinks";
+import { MeetYourNutritionist } from "@/components/MeetYourNutritionist";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <Pillars />
         <Services />
         <Testimonials />
+        <MeetYourNutritionist />
         <SocialLinks />
         <ContactSection />
       </main>
