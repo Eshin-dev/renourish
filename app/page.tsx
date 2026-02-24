@@ -7,6 +7,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Testimonials } from "@/components/Testimonials";
 import { SocialLinks } from "@/components/SocialLinks";
 import { MeetYourNutritionist } from "@/components/MeetYourNutritionist";
+import { GallerySlider } from "@/components/GallerySlider";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <SiteHeader />
       <main>
         <Hero />
+        <GallerySlider />
         <Pillars />
         <Services />
         <Testimonials />
