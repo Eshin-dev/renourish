@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-geist-sans, "Source Sans 3"), "Lora",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-cream: #f8f4ed;
+  --color-sand: #ede4d4;
+  --color-bone: #e0d4c1;
+  --color-sage: #6d866c;
+  --color-moss: #4f6a4f;
+  --color-fern: #7da17f;
+  --color-bark: #3f2c1f;
+  --color-terracotta: #b76a45;
+  --color-cloud: #fdfaf5;
+  --shadow-soft: 0 20px 45px rgba(63, 44, 31, 0.08);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: light;
+  background-color: var(--color-cream);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #fbf7f1, var(--color-cream));
+  color: var(--color-bark);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+}
+
+main {
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+section {
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  background-color: var(--color-moss);
+  color: var(--color-cloud);
+  font-weight: 600;
+  box-shadow: var(--shadow-soft);
+  transition: transform 200ms ease, background-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background-color: var(--color-sage);
+}
+
+.btn-link {
+  font-weight: 600;
+  color: var(--color-terracotta);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
