@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Container } from "./Container";
 
 const highlights = [
-    "Personalised whole body/mind support and guidance",
+    "Personalised whole body and mind support and guidance",
     "Individualised treatment plans",
     "Advice that fits real-life rhythms",
 ];
@@ -34,8 +34,8 @@ export function Hero() {
                         Naturopathic Nutrition
                     </h1>
                     <p className="max-w-2xl text-lg text-bark/80">
-                        Face to face and Zoom consultations available to encourage steady energy, find balance and increase
-                        vitality.
+                        Face-to-face and Zoom consultations are available to encourage steady energy, find balance, and
+                        increase vitality.
                     </p>
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-4">

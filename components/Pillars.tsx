@@ -4,17 +4,17 @@ const pillars = [
     {
         title: "Thorough case taking",
         description:
-            "We begin with your story including current signs, symptoms, and issues and follow by exploring potential contributing factors including past medical history and life experiences.",
+            "We begin with your story, including current signs, symptoms, and issues, and follow by exploring potential contributing factors such as past medical history and life experiences.",
     },
     {
         title: "Whole-food therapeutics",
         description:
-            "Considering seasonal change and incorporating wisdom from Traditional Chinese Medicine, treatment plans are devised which explain the subtle and gentle yet powerful shifts.",
+            "Considering seasonal changes and incorporating wisdom from Traditional Chinese Medicine, treatment plans are devised to explain the subtle, gentle yet powerful shifts.",
     },
     {
         title: "Sustainable rituals",
         description:
-            "Regular sessions to integrate changes with confidence and ease, with reassuring accountability to promote long lasting and successful shifts.",
+            "Regular sessions to integrate changes with confidence and ease, with reassuring accountability to promote long-lasting and successful shifts.",
     },
 ];
 

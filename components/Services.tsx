@@ -5,11 +5,11 @@ const steps = [
         title: "Case Taking Session",
         duration: "2 hours approx.",
         description:
-            "In-depth discussion, including exploration of all head-to-toe messages the body/mind is communicating, with a personalised treatment plan devised.",
+            "In-depth discussion that explores all head-to-toe messages your body and mind are communicating, with a personalised treatment plan devised.",
     },
     {
         title: "Renewal plan",
-        duration: "Hourly follow ups every 2-3 weeks initially",
+        duration: "Hourly follow-ups every 2–3 weeks initially",
         description:
             "Treatment plans are revisited, altered, and adapted to your individual lifestyle and requirements.",
     },
@@ -55,7 +55,7 @@ export function Services() {
                 </div>
                 <div className="mt-10 rounded-3xl border border-sage/30 bg-moss/10 p-6 text-center">
                     <p className="text-lg font-semibold text-bark">
-                        Case taking consultations available for £95 whilst hourly follow up consultations are £65.
+                        Case-taking consultations are available for £95, whilst hourly follow-up consultations are £65.
                     </p>
                     <p className="mt-2 text-bark/75">
                         Email <a className="btn-link" href="mailto:renourishwithrachel@hotmail.com">renourishwithrachel@hotmail.com</a> if you wish to discuss this further.

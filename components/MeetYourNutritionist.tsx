@@ -27,12 +27,12 @@ export function MeetYourNutritionist() {
                     <p className="text-base font-medium text-bark/75">Dip. H.E in Adult Nursing (2009)</p>
                     <p className="text-lg text-bark/80">
                         With a 16-year career in nursing, comprising both hospital-based and general practice positions,
-                        Rachel&apos;s experiences with her own health challenges led her down the path of natural healing.
-                        After recognising that this was the true road to health, Rachel began studying with the
-                        Nutritional Healing Foundation alongside working as a practice nurse and raising a young family,
-                        in order to empower others. Today Rachel combines her nursing knowledge and her qualification in
-                        naturopathic nutrition to guide her clients to renewed energy, vitality, and wellness, whilst
-                        encouraging balance, deep healing, and calm within the body/mind.
+                        my own health challenges eventually nudged me toward natural healing. After recognising that this
+                        was the truest road to health, I began studying with the Nutritional Healing Foundation while
+                        still working as a practice nurse and raising a young family so I could empower others. Today I
+                        combine my nursing knowledge and qualification in naturopathic nutrition to guide you toward
+                        renewed energy, vitality, and wellness—encouraging balance, deep healing, and calm within the
+                        body and mind.
                     </p>
                 </div>
             </Container>

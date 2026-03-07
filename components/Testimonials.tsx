@@ -15,7 +15,7 @@ const testimonials = [
     },
     {
         quote:
-            "Rachel has been so caring and understanding in her approach. I am a lot less stressed, no longer bloated, and sleeping 8 hours at night. My energy has increased and I feel so good now I know what to eat and that I am getting a good, nutritious diet.",
+            "Rachel has been so caring and understanding in her approach. I am a lot less stressed, no longer bloated, and sleeping eight hours a night. My energy has increased and I feel so good now I know what to eat and that I am getting a good, nutritious diet.",
         name: "Annie",
         detail: "Private client",
     },

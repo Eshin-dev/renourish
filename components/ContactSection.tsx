@@ -13,7 +13,7 @@ export function ContactSection() {
                             Book a consultation or request a clarity call
                         </h2>
                         <p className="mt-4 text-bark/80">
-                            Sessions are available virtually across the UK and in-person in
+                            Sessions are available virtually across the UK and in person in
                             Longridge, Preston. We respond to every enquiry within 1–2 working
                             days.
                         </p>
@@ -31,7 +31,7 @@ export function ContactSection() {
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Location</p>
-                            <p>Longridge studio & online appointments.</p>
+                            <p>Longridge studio and online appointments.</p>
                         </div>
                         <div className="flex flex-wrap items-center gap-3">
                             <a className="btn-primary w-full justify-center sm:w-auto" href="mailto:renourishwithrachel@hotmail.com">
