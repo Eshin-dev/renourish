@@ -15,11 +15,11 @@ export default function Home() {
       <SiteHeader />
       <main>
         <Hero />
-        <GallerySlider />
+        <MeetYourNutritionist />
         <Pillars />
+        <GallerySlider />
         <Services />
         <Testimonials />
-        <MeetYourNutritionist />
         <SocialLinks />
         <ContactSection />
       </main>
