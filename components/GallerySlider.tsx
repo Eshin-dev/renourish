@@ -9,7 +9,8 @@ const slides = [
     { file: "/gallery/gallery_3.jpg", alt: "Warm herbal tea with citrus slices" },
     { file: "/gallery/gallery_4.jpg", alt: "Whole foods and grains displayed on linen" },
     { file: "/gallery/gallery_5.jpg", alt: "Nutrition consultation workspace with notes" },
-    { file: "/gallery/gallery_6.jpg", alt: "Botanical illustration and tinctures" },
+    { file: "/gallery/mackrel_pate.png", alt: "Mackerel pate served with seeded crackers" },
+    { file: "/gallery/soup.jpeg", alt: "Seasonal vegetable soup in a ceramic bowl" },
 ];
 
 const SLIDE_DURATION = 7000;
