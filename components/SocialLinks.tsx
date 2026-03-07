@@ -3,7 +3,7 @@ import { Container } from "./Container";
 export const socialLinks = [
     {
         name: "Instagram",
-        href: "https://instagram.com/renourish",
+        href: "https://www.instagram.com/renourishwithrachel?igsh=NzBiYW1lejVobmpk",
         icon: (
             <svg
                 viewBox="0 0 24 24"
@@ -21,7 +21,7 @@ export const socialLinks = [
     },
     {
         name: "Facebook",
-        href: "https://facebook.com/renourish",
+        href: "https://www.facebook.com/profile.php?id=61579145203001#",
         icon: (
             <svg
                 viewBox="0 0 24 24"
@@ -35,28 +35,11 @@ export const socialLinks = [
             </svg>
         ),
     },
-    {
-        name: "YouTube",
-        href: "https://youtube.com/@renourish",
-        icon: (
-            <svg
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-                className="h-6 w-6"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-            >
-                <path d="M21.5 8.4a2.3 2.3 0 0 0-1.7-1.7C18 6.3 12 6.3 12 6.3s-6 0-7.8.4A2.3 2.3 0 0 0 2.5 8.4 37.6 37.6 0 0 0 2.1 12c0 1.2.1 2.4.4 3.6.2.8.9 1.4 1.7 1.6 1.8.4 7.8.4 7.8.4s6 0 7.8-.4a2.3 2.3 0 0 0 1.7-1.6c.3-1.2.4-2.4.4-3.6 0-1.2-.1-2.4-.4-3.6Z" />
-                <path d="m10 14.5 4-2.5-4-2.5v5Z" fill="currentColor" />
-            </svg>
-        ),
-    },
 ];
 
 export function SocialLinks() {
     return (
-        <section className="bg-cream">
+        <section className="bg-cream px-4 sm:px-0">
             <Container className="rounded-[32px] border border-bone bg-cloud p-6 text-center shadow-[0_35px_60px_rgba(63,44,31,0.06)] sm:p-10">
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sage">
                     Find us on socials

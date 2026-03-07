@@ -21,8 +21,8 @@ export function ContactSection() {
                     <div className="space-y-4 text-bark/80">
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Email</p>
-                            <a className="btn-link" href="mailto:hello@renourish.co">
-                                hello@renourish.co
+                            <a className="btn-link" href="mailto:renourishwithrachel@hotmail.com">
+                                renourishwithrachel@hotmail.com
                             </a>
                         </div>
                         <div>
@@ -31,13 +31,13 @@ export function ContactSection() {
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Location</p>
-                            <p>Longridge studio & secure telehealth.</p>
+                            <p>Longridge studio & online appointments.</p>
                         </div>
                         <div className="flex flex-wrap items-center gap-3">
-                            <a className="btn-primary w-full justify-center sm:w-auto" href="mailto:hello@renourish.co">
+                            <a className="btn-primary w-full justify-center sm:w-auto" href="mailto:renourishwithrachel@hotmail.com">
                                 Book Consultation
                             </a>
-                            <a className="btn-link" href="mailto:hello@renourish.co?subject=Clarity%20Call">
+                            <a className="btn-link" href="mailto:renourishwithrachel@hotmail.com?subject=Clarity%20Call">
                                 Request Clarity Call
                             </a>
                         </div>

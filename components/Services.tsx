@@ -2,22 +2,22 @@ import { Container } from "./Container";
 
 const steps = [
     {
-        title: "Foundations session",
-        duration: "75 minutes",
+        title: "Case Taking Session",
+        duration: "2 hours approx.",
         description:
-            "In-depth intake, functional assessment, and a co-created focus for the next six weeks.",
+            "In-depth discussion, including exploration of all head-to-toe messages the body/mind is communicating, with a personalised treatment plan devised.",
     },
     {
         title: "Renewal plan",
-        duration: "3-week follow up",
+        duration: "Hourly follow ups every 2-3 weeks initially",
         description:
-            "Detailed nutrition plan, herbal or supplementation guidance, and lifestyle anchors.",
+            "Treatment plans are revisited, altered, and adapted to your individual lifestyle and requirements.",
     },
     {
-        title: "Integration check-in",
+        title: "Check-ins",
         duration: "30 minutes",
         description:
-            "Refinements, accountability, and adjustments that keep healing practical and kind.",
+            "Available for any potential refinements whilst promoting accountability, keeping healing practical and kind.",
     },
 ];
 
@@ -55,10 +55,10 @@ export function Services() {
                 </div>
                 <div className="mt-10 rounded-3xl border border-sage/30 bg-moss/10 p-6 text-center">
                     <p className="text-lg font-semibold text-bark">
-                        Packages start at £240 for the full journey, with single sessions available.
+                        Case taking consultations available for £95 whilst hourly follow up consultations are £65.
                     </p>
                     <p className="mt-2 text-bark/75">
-                        Email <a className="btn-link" href="mailto:hello@renourish.co">hello@renourish.co</a> to request the current schedule.
+                        Email <a className="btn-link" href="mailto:renourishwithrachel@hotmail.com">renourishwithrachel@hotmail.com</a> if you wish to discuss this further.
                     </p>
                 </div>
             </Container>

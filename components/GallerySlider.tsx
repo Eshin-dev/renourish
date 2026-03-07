@@ -43,11 +43,11 @@ export function GallerySlider() {
         <section className="bg-cream py-14" aria-label="Renourish gallery">
             <div className="mx-auto mb-10 w-full max-w-6xl px-6 text-center sm:px-8">
                 <p className="text-sm font-semibold uppercase tracking-[0.3em] text-sage">Kitchen inspiration</p>
-                <h2 className="mt-3 text-3xl font-semibold text-bark">Seasonal nourishment in practice</h2>
+                <h2 className="mt-3 text-3xl font-semibold text-bark">Individually tailored nourishment in mind.</h2>
                 <p className="mt-4 text-bark/80">
-                    Placeholder copy: highlight the healthy recipes, nutrient-dense treats, and comforting
-                    alternatives to sugary snacks that Rachel curates for clients—think simple swaps, mindful
-                    preparation rituals, and sweet treats that nourish rather than spike.
+                    With the enjoyment of food being paramount, as well as focusing on correct fuel sources, nutrient dense
+                    treats and comforting alternatives, Rachel's philosophy is to focus on balancing these contributing
+                    factors, aiming for positive health outcomes whilst deeply nourishing the body/mind.
                 </p>
             </div>
             <div className="mx-auto w-full max-w-6xl px-4 sm:px-0">

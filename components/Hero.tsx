@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Container } from "./Container";
 
 const highlights = [
-    "Personalized naturopathic nutrition plans",
-    "Root-cause guidance grounded in herbal wisdom",
-    "Support that fits real life rhythms",
+    "Personalised whole body/mind support and guidance",
+    "Individualised treatment plans",
+    "Advice that fits real-life rhythms",
 ];
 
 export function Hero() {
@@ -28,24 +28,28 @@ export function Hero() {
                         />
                     </div>
                     <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sage">
-                        Nourish your whole self
+                        Nourish from within
                     </p>
                     <h1 className="max-w-3xl text-4xl font-semibold leading-tight text-bark sm:text-5xl">
-                        Naturopathic nutrition consultations for grounded energy and steady vitality.
+                        Naturopathic Nutrition
                     </h1>
                     <p className="max-w-2xl text-lg text-bark/80">
-                        Renourish partners with you to understand your body&apos;s signals, rebuild nourishment, and create
-                        rituals that feel gentle yet deeply restorative.
+                        Face to face and Zoom consultations available to encourage steady energy, find balance and increase
+                        vitality.
                     </p>
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-4">
-                    <a className="btn-primary" href="mailto:hello@renourish.co">
+                    <a className="btn-primary" href="mailto:renourishwithrachel@hotmail.com">
                         Book a Consultation
                     </a>
                     <Link href="#services" className="btn-link">
                         Explore the Process
                     </Link>
                 </div>
+                <p className="max-w-3xl text-lg text-bark/80">
+                    Renourish partners with you to understand and interpret your body's signals, rebuild nourishment, and
+                    create gentle and supportive rituals that are powerful and deeply restorative.
+                </p>
                 <ul className="grid w-full gap-4 text-left text-bark/85 md:grid-cols-3">
                     {highlights.map((line) => (
                         <li key={line} className="flex items-center gap-3 rounded-2xl border border-sand bg-cream/80 px-4 py-3">
@@ -60,16 +64,20 @@ export function Hero() {
                         <p className="mt-4 text-3xl font-semibold text-bark">3-part journey</p>
                         <p className="mt-2 text-sm text-bark/70">Assess | Renew | Sustain</p>
                         <p className="mt-6 text-bark/80">
-                            Each session marries modern nutrition science with botanicals, mindful practices, and seasonal
-                            adjustments so you can feel centered year-round.
+                            Each session marries the understanding of individual nutritional requirements, incorporating the
+                            science of nutrition, whilst emphasising whole foods. Naturopathic techniques and seasonal
+                            adjustments are carefully considered to promote a feeling of year-round internal calm.
                         </p>
                     </div>
                     <div className="mt-6 rounded-3xl border border-bone bg-cream p-6 md:mt-0">
                         <p className="text-sm font-semibold text-sage">What to expect</p>
                         <ul className="mt-4 space-y-3 text-sm text-bark/80">
-                            <li>Comprehensive intake & functional review</li>
-                            <li>Tailored nourishment plan within 48 hours</li>
-                            <li>Ongoing, compassionate check-ins</li>
+                            <li>Regular consultations to respectfully adjust individual treatment plans.</li>
+                            <li>Tailored plans and supportive information sent directly within 48 hours.</li>
+                            <li>
+                                Personalised support and the option to contact Renourish in between sessions for any queries
+                                that require attention.
+                            </li>
                         </ul>
                     </div>
                 </div>

@@ -3,21 +3,21 @@ import { Container } from "./Container";
 const testimonials = [
     {
         quote:
-            "I finally understand how to fuel my energy without extremes. The plan felt caring, not prescriptive.",
-        name: "Marina P.",
-        detail: "Creative director & mum of two",
+            "Over time, Rachel has helped me better understand my body's individual needs. I've genuinely appreciated her support and guidance over the past few months.",
+        name: "Sally",
+        detail: "Private client",
     },
     {
         quote:
-            "Renourish translated my lab results into simple rituals and meals that work with my travel schedule.",
-        name: "Darius K.",
-        detail: "Wellness retreat host",
+            "This has genuinely made such a difference. The more I continue with the advice and guidance she gives, the less frequent my endometriosis symptoms are becoming. Highly recommended!",
+        name: "Sarah",
+        detail: "Private client",
     },
     {
         quote:
-            "Each session felt like a calm reset. Gentle tweaks stacked up to real improvements in sleep and digestion.",
-        name: "Elliot R.",
-        detail: "Photographer",
+            "Rachel has been so caring and understanding in her approach. I am a lot less stressed, no longer bloated, and sleeping 8 hours at night. My energy has increased and I feel so good now I know what to eat and that I am getting a good, nutritious diet.",
+        name: "Annie",
+        detail: "Private client",
     },
 ];
 
@@ -29,7 +29,7 @@ export function Testimonials() {
                     <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sage">
                         Client reflections
                     </p>
-                    <h2 className="text-3xl font-semibold text-bark">Stories of renewal</h2>
+                    <h2 className="text-3xl font-semibold text-bark">Stories of Renewal</h2>
                     <p className="mx-auto max-w-3xl text-bark/80">
                         Confidentiality matters, so we keep details minimal and impact tangible.
                     </p>

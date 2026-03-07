@@ -2,19 +2,19 @@ import { Container } from "./Container";
 
 const pillars = [
     {
-        title: "Deep listening",
+        title: "Thorough case taking",
         description:
-            "We begin with story, lifestyle, and lab context to identify patterns and stressors beneath symptoms.",
+            "We begin with your story including current signs, symptoms, and issues and follow by exploring potential contributing factors including past medical history and life experiences.",
     },
     {
         title: "Whole-food therapeutics",
         description:
-            "Seasonal meal maps, herbal allies, and supplementation only when it truly supports your plan.",
+            "Considering seasonal change and incorporating wisdom from Traditional Chinese Medicine, treatment plans are devised which explain the subtle and gentle yet powerful shifts.",
     },
     {
         title: "Sustainable rituals",
         description:
-            "Gentle accountability, grounding practices, and check-ins to integrate changes with ease.",
+            "Regular sessions to integrate changes with confidence and ease, with reassuring accountability to promote long lasting and successful shifts.",
     },
 ];
 
@@ -28,8 +28,9 @@ export function Pillars() {
                     </p>
                     <h2 className="text-3xl font-semibold text-bark">The Renourish pillars</h2>
                     <p className="mx-auto max-w-2xl text-bark/80">
-                        Rooted in naturopathic tradition and guided by evidence, each pillar
-                        keeps your care tailored, warm, and grounded.
+                        Whilst the knowledge is rooted in naturopathic teachings and guided by scientific evidence, each
+                        pillar keeps your individual case personal to you and is structured with your views at the very heart
+                        of your journey.
                     </p>
                 </div>
                 <div className="mt-10 grid gap-6 md:grid-cols-3">
