@@ -34,7 +34,7 @@ export function Hero() {
                         Naturopathic Nutrition
                     </h1>
                     <p className="max-w-2xl text-lg text-bark/80">
-                        Face-to-face and Zoom consultations are available to encourage steady energy, find balance, and
+                        Face-to-face and Zoom consultations are available to encourage steady energy, find balance and
                         increase vitality.
                     </p>
                 </div>
@@ -47,7 +47,7 @@ export function Hero() {
                     </Link>
                 </div>
                 <p className="max-w-3xl text-lg text-bark/80">
-                    Renourish partners with you to understand and interpret your body&apos;s signals, rebuild nourishment, and
+                    Renourish partners with you to understand and interpret your body&apos;s signals, rebuild nourishment and
                     create gentle and supportive rituals that are powerful and deeply restorative.
                 </p>
                 <ul className="grid w-full gap-4 text-left text-bark/85 md:grid-cols-3">

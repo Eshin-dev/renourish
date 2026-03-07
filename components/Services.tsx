@@ -11,11 +11,10 @@ const steps = [
         title: "Renewal plan",
         duration: "Hourly follow-ups every 2–3 weeks initially",
         description:
-            "Treatment plans are revisited, altered, and adapted to your individual lifestyle and requirements.",
+            "Treatment plans are revisited, altered and adapted to your individual lifestyle and requirements.",
     },
     {
         title: "Check-ins",
-        duration: "30 minutes",
         description:
             "Available for any potential refinements whilst promoting accountability, keeping healing practical and kind.",
     },
@@ -34,7 +33,7 @@ export function Services() {
                     </h2>
                     <p className="mx-auto max-w-3xl text-bark/80">
                         We work virtually or in-person by appointment. Expect thoughtful
-                        guidance, realistic adjustments, and resources sent within 48 hours
+                        guidance, realistic adjustments and resources sent within 48 hours
                         of every session.
                     </p>
                 </div>

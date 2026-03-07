@@ -4,7 +4,7 @@ const pillars = [
     {
         title: "Thorough case taking",
         description:
-            "We begin with your story, including current signs, symptoms, and issues, and follow by exploring potential contributing factors such as past medical history and life experiences.",
+            "We begin with your story, including current signs, symptoms and issues before exploring potential contributing factors such as past medical history and life experiences.",
     },
     {
         title: "Whole-food therapeutics",

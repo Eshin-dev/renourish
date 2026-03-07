@@ -48,7 +48,7 @@ export function SocialLinks() {
                     Follow gentle guidance between sessions
                 </h2>
                 <p className="mx-auto mt-3 max-w-2xl text-bark/80">
-                    Seasonal nourishment notes, herbal spotlights, and behind-the-scenes snippets from
+                    Seasonal nourishment notes, herbal spotlights and behind-the-scenes snippets from
                     Longridge. Join the community:
                 </p>
                 <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

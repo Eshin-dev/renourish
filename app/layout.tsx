@@ -16,7 +16,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://renourish.co";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const defaultTitle = "Renourish | Naturopathic Nutrition in Longridge, Preston";
 const defaultDescription =
-  "Naturopathic nutrition consultations, personalised treatment plans, and gentle rituals designed by Rachel Dinsdale in Longridge, Preston.";
+  "Naturopathic nutrition consultations, personalised treatment plans and gentle rituals designed by Rachel Dinsdale in Longridge, Preston.";
 const ogImage = `${siteUrl}${basePath}/renourish_logo_tpBgrnd.png`;
 
 export const metadata: Metadata = {

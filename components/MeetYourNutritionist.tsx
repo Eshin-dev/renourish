@@ -31,7 +31,7 @@ export function MeetYourNutritionist() {
                         was the truest road to health, I began studying with the Nutritional Healing Foundation while
                         still working as a practice nurse and raising a young family so I could empower others. Today I
                         combine my nursing knowledge and qualification in naturopathic nutrition to guide you toward
-                        renewed energy, vitality, and wellness—encouraging balance, deep healing, and calm within the
+                        renewed energy, vitality and wellness, encouraging balance, deep healing and calm within the
                         body and mind.
                     </p>
                 </div>
