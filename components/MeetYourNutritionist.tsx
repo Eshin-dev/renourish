@@ -27,7 +27,7 @@ export function MeetYourNutritionist() {
                     <p className="text-base font-medium text-bark/75">Dip. H.E in Adult Nursing (2009)</p>
                     <p className="text-lg text-bark/80">
                         With a 16-year career in nursing, comprising both hospital-based and general practice positions,
-                        Rachel's experiences with her own health challenges led her down the path of natural healing.
+                        Rachel&apos;s experiences with her own health challenges led her down the path of natural healing.
                         After recognising that this was the true road to health, Rachel began studying with the
                         Nutritional Healing Foundation alongside working as a practice nurse and raising a young family,
                         in order to empower others. Today Rachel combines her nursing knowledge and her qualification in

@@ -46,7 +46,7 @@ export function GallerySlider() {
                 <h2 className="mt-3 text-3xl font-semibold text-bark">Individually tailored nourishment in mind.</h2>
                 <p className="mt-4 text-bark/80">
                     With the enjoyment of food being paramount, as well as focusing on correct fuel sources, nutrient dense
-                    treats and comforting alternatives, Rachel's philosophy is to focus on balancing these contributing
+                    treats and comforting alternatives, Rachel&apos;s philosophy is to focus on balancing these contributing
                     factors, aiming for positive health outcomes whilst deeply nourishing the body/mind.
                 </p>
             </div>
