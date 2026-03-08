@@ -27,15 +27,6 @@
 4. Credentials/testimonials for trust.
 5. Contact details + booking CTA repeated in footer.
 
-## Tips Content & Navigation
-
-- Add a `Tips` item to the primary nav; desktop shows a dropdown, mobile presents a stacked list within the menu.
-- Each dropdown entry links to a statically generated `/tips/[slug]` page; use descriptive slugs (`hydration-ritual`, `seasonal-eating`).
-- Implement a shared `TipLayout` component (hero, key takeaway list, actionable steps, share CTA) fed by a typed content object so every page stays uniform.
-- Display metadata per tip: title, 1-sentence promise, estimated read time, CTA button (“Book a consultation”) plus optional downloadable checklist link.
-- Close every tip with a share-friendly block (copy link button + social icons) to encourage reposting on Instagram, Pinterest, and LinkedIn.
-- Keep copy educational and lifestyle-focused; avoid prescriptive medical claims and emphasize personalization through professional guidance.
-
 ## Interaction Notes
 
 - Buttons: pill or softly rounded corners, solid fills using primary green; hover = lighter tint + subtle shadow.
