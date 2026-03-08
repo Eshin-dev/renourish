@@ -6,8 +6,10 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { TipLayout } from "@/components/tips/TipLayout";
 import { getTipBySlug, tipSlugs } from "@/content/tips";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://renourish.co";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://eshin-dev.github.io";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const defaultSubpath = process.env.NODE_ENV === "production" ? "/renourish" : "";
+const publicBasePath = basePath || defaultSubpath;
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -29,18 +31,19 @@ export async function generateMetadata({ params }: TipPageParams): Promise<Metad
     }
 
     const canonicalPath = `/tips/${tip.slug}`;
-    const ogImage = `${siteUrl}${basePath}/renourish_logo_tpBgrnd.png`;
+    const canonicalHref = `${publicBasePath}${canonicalPath}`;
+    const ogImage = `${siteUrl}${publicBasePath}/renourish_logo_tpBgrnd.png`;
 
     return {
         title: tip.title,
         description: tip.promise,
         alternates: {
-            canonical: canonicalPath,
+            canonical: canonicalHref,
         },
         openGraph: {
             title: tip.title,
             description: tip.promise,
-            url: `${siteUrl}${canonicalPath}`,
+            url: `${siteUrl}${canonicalHref}`,
             type: "article",
             siteName: "Renourish",
             images: [
@@ -69,7 +72,7 @@ export default async function TipPage({ params }: TipPageParams) {
         notFound();
     }
 
-    const shareUrl = `${siteUrl}${basePath}/tips/${tip.slug}`;
+    const shareUrl = `${siteUrl}${canonicalHref}`;
 
     return (
         <>

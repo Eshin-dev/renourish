@@ -12,12 +12,14 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://renourish.co";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://eshin-dev.github.io";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const defaultSubpath = process.env.NODE_ENV === "production" ? "/renourish" : "";
+const publicBasePath = basePath || defaultSubpath;
 const defaultTitle = "Renourish | Naturopathic Nutrition in Longridge, Preston";
 const defaultDescription =
   "Naturopathic nutrition consultations, personalised treatment plans and gentle rituals designed by Rachel Dinsdale in Longridge, Preston.";
-const ogImage = `${siteUrl}${basePath}/renourish_logo_tpBgrnd.png`;
+const ogImage = `${siteUrl}${publicBasePath}/renourish_logo_tpBgrnd.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -34,7 +36,7 @@ export const metadata: Metadata = {
     "holistic wellness UK",
   ],
   alternates: {
-    canonical: "/",
+    canonical: publicBasePath || "/",
   },
   openGraph: {
     type: "website",

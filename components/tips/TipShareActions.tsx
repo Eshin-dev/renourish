@@ -22,6 +22,18 @@ const socials = [
         ),
     },
     {
+        name: "Facebook",
+        buildHref: (url: string, copy?: string) => {
+            const base = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;
+            return copy ? `${base}&quote=${encodeURIComponent(copy)}` : base;
+        },
+        icon: (
+            <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5">
+                <path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3H12V6.7c0-.4.3-.7.7-.7H15V3Z" />
+            </svg>
+        ),
+    },
+    {
         name: "Pinterest",
         buildHref: (url: string, copy: string) =>
             `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(url)}&description=${encodeURIComponent(
@@ -31,16 +43,6 @@ const socials = [
             <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5">
                 <path d="M12 2.5c-5.1 0-9.1 3.7-9.1 8.6 0 3.5 2.2 6.4 5.4 7.6-.1-.6-.2-1.5 0-2.1.2-.8 1.4-5 1.4-5s-.4-.9-.4-2.2c0-2.1 1.2-3.7 2.7-3.7 1.3 0 1.9 1 1.9 2.1 0 1.3-.8 3.1-1.3 4.9-.4 1.5.8 2.7 2.2 2.7 2.6 0 4.6-2.7 4.6-6.6C21.3 6 17.4 2.5 12 2.5Z" />
                 <path d="m9.5 21.3 1-3.6" />
-            </svg>
-        ),
-    },
-    {
-        name: "LinkedIn",
-        buildHref: (url: string) =>
-            `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
-        icon: (
-            <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5">
-                <path d="M6.7 9.5H4V20h2.7ZM5.3 4a1.8 1.8 0 1 0 0 3.7 1.8 1.8 0 0 0 0-3.7ZM20 20h-2.7v-5.4c0-2.2-2.6-2-2.6 0V20H12V9.5h2.7v1.5c1.2-2.2 5.3-2.4 5.3 2v7Z" />
             </svg>
         ),
     },
