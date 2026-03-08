@@ -72,6 +72,8 @@ export default async function TipPage({ params }: TipPageParams) {
         notFound();
     }
 
+    const canonicalPath = `/tips/${tip.slug}`;
+    const canonicalHref = `${publicBasePath}${canonicalPath}`;
     const shareUrl = `${siteUrl}${canonicalHref}`;
 
     return (
