@@ -27,7 +27,7 @@ export function ContactSection() {
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Consultation hours</p>
-                            <p>Tuesday – Friday, 9am – 5pm UK time</p>
+                            <p>Please get in touch to discuss mutually convenient times</p>
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Location</p>
