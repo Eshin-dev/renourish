@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "./Container";
+import { TrackedLink } from "./TrackedLink";
 
 const highlights = [
     "Personalised whole body and mind support and guidance",
@@ -39,9 +40,14 @@ export function Hero() {
                     </p>
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-4">
-                    <a className="btn-primary" href="mailto:renourishwithrachel@hotmail.com">
+                    <TrackedLink
+                        className="btn-primary"
+                        href="mailto:renourishwithrachel@hotmail.com"
+                        eventName="book_consultation_click"
+                        eventParams={{ location: "hero" }}
+                    >
                         Book a Consultation
-                    </a>
+                    </TrackedLink>
                     <Link href="#services" className="btn-link">
                         Explore the Process
                     </Link>
