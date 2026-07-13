@@ -1,4 +1,5 @@
 import { Container } from "./Container";
+import { TrackedLink } from "./TrackedLink";
 
 export function ContactSection() {
     return (
@@ -21,9 +22,14 @@ export function ContactSection() {
                     <div className="space-y-4 text-bark/80">
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Email</p>
-                            <a className="btn-link" href="mailto:renourishwithrachel@hotmail.com">
+                            <TrackedLink
+                                className="btn-link"
+                                href="mailto:renourishwithrachel@hotmail.com"
+                                eventName="book_consultation_click"
+                                eventParams={{ location: "contact_section", action: "email_enquiry" }}
+                            >
                                 renourishwithrachel@hotmail.com
-                            </a>
+                            </TrackedLink>
                         </div>
                         <div>
                             <p className="text-sm font-semibold text-bark/70">Consultation hours</p>
@@ -34,12 +40,22 @@ export function ContactSection() {
                             <p>Longridge studio and online appointments.</p>
                         </div>
                         <div className="flex flex-wrap items-center gap-3">
-                            <a className="btn-primary w-full justify-center sm:w-auto" href="mailto:renourishwithrachel@hotmail.com">
+                            <TrackedLink
+                                className="btn-primary w-full justify-center sm:w-auto"
+                                href="mailto:renourishwithrachel@hotmail.com"
+                                eventName="book_consultation_click"
+                                eventParams={{ location: "contact_section" }}
+                            >
                                 Book Consultation
-                            </a>
-                            <a className="btn-link" href="mailto:renourishwithrachel@hotmail.com?subject=Clarity%20Call">
+                            </TrackedLink>
+                            <TrackedLink
+                                className="btn-link"
+                                href="mailto:renourishwithrachel@hotmail.com?subject=Clarity%20Call"
+                                eventName="request_clarity_call_click"
+                                eventParams={{ location: "contact_section" }}
+                            >
                                 Request Clarity Call
-                            </a>
+                            </TrackedLink>
                         </div>
                     </div>
                 </div>

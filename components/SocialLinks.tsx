@@ -1,4 +1,5 @@
 import { Container } from "./Container";
+import { TrackedLink } from "./TrackedLink";
 
 export const socialLinks = [
     {
@@ -53,16 +54,18 @@ export function SocialLinks() {
                 </p>
                 <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                     {socialLinks.map((link) => (
-                        <a
+                        <TrackedLink
                             key={link.name}
                             href={link.href}
                             target="_blank"
                             rel="noreferrer"
+                            eventName={`${link.name.toLowerCase()}_click`}
+                            eventParams={{ location: "social_section" }}
                             className="flex items-center gap-3 rounded-full border border-sand bg-white px-5 py-3 text-bark transition hover:border-sage"
                         >
                             <span className="text-sage">{link.icon}</span>
                             <span className="font-semibold">{link.name}</span>
-                        </a>
+                        </TrackedLink>
                     ))}
                 </div>
             </Container>
